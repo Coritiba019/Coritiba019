@@ -371,6 +371,7 @@
   <rect x="752" y="82" width="11" height="11" rx="2" fill="#161b22"/>
   <rect x="752" y="96" width="11" height="11" rx="2" fill="#006d32"><animate attributeName="fill" dur="33.39s" repeatCount="indefinite" calcMode="discrete" values="#006d32;#161b22;#161b22" keyTimes="0;0.9939;1"/></rect>
   <rect x="752" y="110" width="11" height="11" rx="2" fill="#161b22"/>
+  <rect x="752" y="124" width="11" height="11" rx="2" fill="#161b22"/>
   
   <g visibility="hidden">
     <set attributeName="visibility" to="visible" begin="0.81s"/>
